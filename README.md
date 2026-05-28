@@ -17,10 +17,6 @@ Using Customer Retail Dataset to Implement and Compare Machine Learning Models
 12. Results and Findings
 13. Learning Outcomes
 14. Conclusion
-15. Future Improvements
-16. How to Run the Project
-17. Project Structure
-18. Requirements
 
 ---
 
